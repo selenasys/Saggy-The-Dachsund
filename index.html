@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A family-friendly guide to dachshunds, their care, shedding, and what owning one really takes.">
+  <title>Why a Dachshund? | A Family Guide</title>
+  <style>
+    :root {
+      --ink: #29251f;
+      --muted: #6d665d;
+      --cream: #fbf8f2;
+      --paper: #fffefa;
+      --brown: #76513b;
+      --tan: #ead9c5;
+      --blue: #dceaf0;
+      --line: #e9e1d7;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; background: var(--cream); color: var(--ink);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+    header {
+      padding: 18px 7%; display: flex; justify-content: space-between;
+      align-items: center; gap: 18px; border-bottom: 1px solid var(--line);
+      background: rgba(255,254,250,.9);
+    }
+    .brand { font-weight: 800; letter-spacing: .02em; color: var(--brown); }
+    nav { display: flex; gap: 20px; flex-wrap: wrap; }
+    nav a { color: var(--muted); text-decoration: none; font-size: .92rem; }
+    nav a:hover { color: var(--brown); }
+    main { max-width: 1050px; margin: auto; padding: 0 22px 70px; }
+    .hero {
+      display: grid; grid-template-columns: 1.05fr .95fr; gap: 38px;
+      align-items: center; padding: 68px 0 54px;
+    }
+    .eyebrow {
+      color: var(--brown); text-transform: uppercase; letter-spacing: .13em;
+      font-size: .76rem; font-weight: 800;
+    }
+    h1 { font-size: clamp(2.6rem, 6vw, 4.7rem); line-height: 1.05; margin: 12px 0 18px; letter-spacing: -.055em; }
+    h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); line-height: 1.15; letter-spacing: -.035em; margin: 0 0 14px; }
+    h3 { margin: 0 0 8px; font-size: 1.12rem; }
+    p { color: var(--muted); margin: 0 0 14px; }
+    .hero p { font-size: 1.08rem; max-width: 520px; }
+    .hero-art {
+      min-height: 330px; border-radius: 28px; overflow: hidden;
+      background: linear-gradient(145deg, #e9d7c2, #dceaf0);
+      display: grid; place-items: center; position: relative;
+    }
+    .hero-art img { width: 100%; height: 100%; min-height: 330px; object-fit: cover; display: block; }
+    .photo-note { position: absolute; bottom: 12px; right: 12px; background: #fffefaeb; padding: 5px 10px; border-radius: 20px; font-size: .72rem; color: var(--muted); }
+    .button {
+      display: inline-block; margin-top: 12px; padding: 12px 18px;
+      border-radius: 999px; background: var(--brown); color: white;
+      text-decoration: none; font-weight: 700; font-size: .92rem;
+    }
+    section { padding: 48px 0; border-top: 1px solid var(--line); }
+    .section-intro { max-width: 650px; margin-bottom: 25px; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .card {
+      background: var(--paper); border: 1px solid var(--line); border-radius: 18px;
+      padding: 22px;
+    }
+    .icon { font-size: 1.55rem; margin-bottom: 8px; }
+    .highlight { background: var(--blue); border-radius: 22px; padding: 28px; }
+    .highlight p { color: #4f6269; }
+    .coat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 22px; }
+    .coat { background: var(--paper); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; }
+    .coat img { width: 100%; height: 155px; object-fit: cover; display: block; }
+    .coat div { padding: 17px; }
+    .tag { display: inline-block; font-size: .75rem; font-weight: 800; color: var(--brown); background: var(--tan); padding: 3px 9px; border-radius: 20px; margin-bottom: 8px; }
+    .checklist { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 22px; }
+    .check { display: flex; gap: 11px; background: var(--paper); border: 1px solid var(--line); border-radius: 13px; padding: 14px; color: var(--muted); }
+    .check span { color: var(--brown); font-weight: 900; }
+    .note { font-size: .88rem; border-left: 3px solid var(--brown); padding-left: 14px; margin-top: 18px; }
+    .closing { text-align: center; background: #f0e7dc; border-radius: 24px; padding: 38px 24px; margin-top: 40px; }
+    .closing p { max-width: 650px; margin: 0 auto 12px; }
+    footer { text-align: center; color: #8b8379; font-size: .82rem; padding: 28px 20px; }
+    @media (max-width: 760px) {
+      header { align-items: flex-start; flex-direction: column; }
+      .hero { grid-template-columns: 1fr; padding-top: 45px; }
+      .cards, .coat-grid { grid-template-columns: 1fr; }
+      .coat img { height: 190px; }
+      .checklist { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">THE DACHSHUND GUIDE</div>
+    <nav aria-label="Main navigation">
+      <a href="#personality">Personality</a>
+      <a href="#shedding">Shedding</a>
+      <a href="#care">Care</a>
+      <a href="#family">Family plan</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div>
+        <div class="eyebrow">A little dog with a big personality</div>
+        <h1>Why a<br>dachshund?</h1>
+        <p>Dachshunds are curious, funny, loyal little dogs. I made this guide to show what living with one could look like — including the good parts, the responsibilities, and the honest facts about shedding.</p>
+        <a class="button" href="#shedding">Let's talk about shedding ↓</a>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1612195583950-b8fd34c87093?auto=format&fit=crop&w=1100&q=85" alt="A dachshund sitting outdoors">
+        <span class="photo-note">Dachshund photo</span>
+      </div>
+    </div>
+
+    <section id="personality">
+      <div class="section-intro">
+        <div class="eyebrow">01 · The personality</div>
+        <h2>Small size, lots of character.</h2>
+        <p>Dachshunds were originally bred to hunt, so they can be brave, alert, clever, and determined. Every dog is different, but these are traits many dachshund owners enjoy.</p>
+      </div>
+      <div class="cards">
+        <article class="card"><div class="icon">🐾</div><h3>Playful and curious</h3><p>They often enjoy sniffing, exploring, puzzle toys, and short games with their people.</p></article>
+        <article class="card"><div class="icon">❤️</div><h3>Close companions</h3><p>Many love spending time with their family and being included in everyday activities.</p></article>
+        <article class="card"><div class="icon">🏡</div><h3>Can suit different homes</h3><p>They can live in many home types, as long as their exercise, training, and companionship needs are met.</p></article>
+      </div>
+    </section>
+
+    <section id="shedding">
+      <div class="section-intro">
+        <div class="eyebrow">02 · The honest shedding answer</div>
+        <h2>Could a dachshund work for a family that dislikes lots of shedding?</h2>
+        <p>Dachshunds do shed. No coat type is completely shed-free or hypoallergenic. However, their three coat types can have different grooming and shedding patterns.</p>
+      </div>
+      <div class="highlight">
+        <h3>Worth looking into: a smooth-coated dachshund</h3>
+        <p>Smooth-coated dachshunds have short, sleek fur and usually need less brushing than longhaired or wirehaired dachshunds. They still shed, so fur around the home is possible. A family should meet an individual dog and talk with a veterinarian or reputable rescue about what to expect.</p>
+      </div>
+      <div class="coat-grid">
+        <article class="coat">
+          <img src="https://images.unsplash.com/photo-1612195583950-b8fd34c87093?auto=format&fit=crop&w=700&q=80" alt="Smooth-coated dachshund">
+          <div><span class="tag">Short, sleek coat</span><h3>Smooth-haired</h3><p>Usually the simplest coat to maintain. Still sheds, but generally needs only occasional brushing.</p></div>
+        </article>
+        <article class="coat">
+          <img src="https://images.unsplash.com/photo-1612536057832-2ff7ead58194?auto=format&fit=crop&w=700&q=80" alt="Longhaired dachshund">
+          <div><span class="tag">Longer, flowing coat</span><h3>Longhaired</h3><p>Needs more frequent brushing to prevent tangles. Often leaves more noticeable loose hair.</p></div>
+        </article>
+        <article class="coat">
+          <img src="https://images.unsplash.com/photo-1612536057832-2ff7ead58194?auto=format&fit=crop&w=700&q=80" alt="Wirehaired dachshund">
+          <div><span class="tag">Rough, wiry coat</span><h3>Wirehaired</h3><p>Needs regular coat care, including brushing and occasional professional grooming. Shedding varies.</p></div>
+        </article>
+      </div>
+      <p class="note"><strong>Important:</strong> If shedding is a deal-breaker for the family, a dachshund may not be the right choice. Spending time with an adult dog of the coat type you're considering is a better test than relying on breed descriptions alone.</p>
+    </section>
+
+    <section id="care">
+      <div class="section-intro">
+        <div class="eyebrow">03 · What they need</div>
+        <h2>A happy dachshund needs more than cuddles.</h2>
+        <p>Being a good dog owner means planning for everyday care, training, and health — for the dog's whole life.</p>
+      </div>
+      <div class="cards">
+        <article class="card"><div class="icon">🚶</div><h3>Daily activity</h3><p>Walks, sniffing time, and safe play help keep them active. Exercise should suit the individual dog's age and health.</p></article>
+        <article class="card"><div class="icon">🎓</div><h3>Kind, steady training</h3><p>Positive-reward training, patience, and early socialization help build good habits.</p></article>
+        <article class="card"><div class="icon">🩺</div><h3>Back-safe habits</h3><p>Dachshunds are prone to back problems. Keep them at a healthy weight, discourage repeated jumping, and ask a vet about safe handling and stairs.</p></article>
+        <article class="card"><div class="icon">🪮</div><h3>Grooming and cleaning</h3><p>Brushing, nail trims, ear checks, baths when needed, and vacuuming are part of owning any dog.</p></article>
+        <article class="card"><div class="icon">🧩</div><h3>Mental enrichment</h3><p>Snuffle games, food puzzles, and short training sessions give their clever noses and brains something to do.</p></article>
+        <article class="card"><div class="icon">💰</div><h3>Money and vet care</h3><p>Food, supplies, vaccines, checkups, dental care, insurance or emergency savings, and unexpected costs all need a family budget.</p></article>
+      </div>
+    </section>
+
+    <section id="family">
+      <div class="section-intro">
+        <div class="eyebrow">04 · A realistic family plan</div>
+        <h2>How I can help with the responsibility</h2>
+        <p>A dog is a family commitment, not just a present. Here's a plan we could discuss and adjust together.</p>
+      </div>
+      <div class="checklist">
+        <div class="check"><span>✓</span><div><strong>Daily jobs</strong><br>Help with feeding, fresh water, walks, play, and cleaning up.</div></div>
+        <div class="check"><span>✓</span><div><strong>Fur and grooming</strong><br>Brush regularly, use washable blankets, and help vacuum shared spaces.</div></div>
+        <div class="check"><span>✓</span><div><strong>Training</strong><br>Practise short training sessions and follow the family's house rules.</div></div>
+        <div class="check"><span>✓</span><div><strong>Back safety</strong><br>Help make safe spaces and follow the vet's advice about jumping and stairs.</div></div>
+        <div class="check"><span>✓</span><div><strong>Research first</strong><br>Meet dachshunds, ask about their health and temperament, and consider adoption.</div></div>
+        <div class="check"><span>✓</span><div><strong>Family agreement</strong><br>Make sure every person at home is comfortable before deciding.</div></div>
+      </div>
+      <p class="note">A useful next step could be meeting a smooth-coated adult dachshund with the whole family, then seeing how everyone feels about the dog's actual shedding, energy, and personality.</p>
+    </section>
+
+    <div class="closing">
+      <div class="eyebrow">My request</div>
+      <h2>Could we learn more together?</h2>
+      <p>I know a dachshund would mean extra work, money, cleaning, and planning. I'm not asking for an instant yes. I'm asking if we can research it, meet a few dachshunds, and decide as a family whether one could be a good fit for our home.</p>
+      <p><strong>Love for a dog also means being ready to care for it every day.</strong></p>
+    </div>
+  </main>
+  <footer>Made with care by a dachshund fan · Please research and meet dogs before making a family decision.</footer>
+</body>
+</html>
